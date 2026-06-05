@@ -1,0 +1,9 @@
+pandas 
+numpy
+joblib
+Flask
+scikit-learn==1.6.1
+matplotlib
+plotly
+gunicorn
+xgboostpip 
